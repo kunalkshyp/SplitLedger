@@ -21,15 +21,14 @@ export function AnimatedBalance({
   style,
 }: AnimatedBalanceProps) {
   const reducedMotion = useReducedMotion();
-  const [displayMinor, setDisplayMinor] = useState(amountMinor);
+  const [animatedMinor, setAnimatedMinor] = useState(amountMinor);
 
   useEffect(() => {
-    if (reducedMotion || displayMinor === amountMinor) {
-      setDisplayMinor(amountMinor);
+    if (reducedMotion || animatedMinor === amountMinor) {
       return;
     }
 
-    const startVal = displayMinor;
+    const startVal = animatedMinor;
     const diff = amountMinor - startVal;
     const duration = 260;
     const startTime = Date.now();
@@ -39,7 +38,7 @@ export function AnimatedBalance({
       const elapsed = Date.now() - startTime;
       const t = Math.min(1, elapsed / duration);
       const eased = 1 - Math.pow(1 - t, 3);
-      setDisplayMinor(Math.round(startVal + diff * eased));
+      setAnimatedMinor(Math.round(startVal + diff * eased));
       if (t < 1) {
         frameId = requestAnimationFrame(tick);
       }
@@ -50,9 +49,11 @@ export function AnimatedBalance({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [amountMinor, reducedMotion]);
 
+  const valueToDisplay = reducedMotion ? amountMinor : animatedMinor;
+
   return (
     <Text style={style}>
-      {formatINR(displayMinor, { showSign, omitZeroDecimals })}
+      {formatINR(valueToDisplay, { showSign, omitZeroDecimals })}
     </Text>
   );
 }
