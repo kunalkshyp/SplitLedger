@@ -1,8 +1,12 @@
+const jestExpoPreset = require('jest-expo/jest-preset');
+
 module.exports = {
-  preset: 'jest-expo',
+  ...jestExpoPreset,
+  resolver: undefined,
   setupFilesAfterEnv: ['<rootDir>/tests/setup.ts'],
   testMatch: ['<rootDir>/tests/**/*.test.ts', '<rootDir>/tests/**/*.test.tsx'],
   moduleNameMapper: {
+    ...(jestExpoPreset.moduleNameMapper || {}),
     '^@/(.*)$': '<rootDir>/src/$1',
   },
   transformIgnorePatterns: [
