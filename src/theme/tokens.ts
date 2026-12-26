@@ -3,6 +3,9 @@ export interface ThemeColors {
   surface: string;
   surfaceElevated: string;
   surfaceMuted: string;
+  glassSurface: string;
+  glassBorder: string;
+  glassHighlight: string;
   border: string;
   borderSubtle: string;
   textPrimary: string;
@@ -11,6 +14,8 @@ export interface ThemeColors {
   accent: string;
   accentText: string;
   accentSoft: string;
+  crtDeep: string;
+  crtSecondary: string;
   positive: string;
   positiveSoft: string;
   negative: string;
@@ -20,45 +25,55 @@ export interface ThemeColors {
 }
 
 export const lightColors: ThemeColors = {
-  background: '#F7F6F2',
+  background: '#F5F7F5',
   surface: '#FFFFFF',
   surfaceElevated: '#FFFFFF',
-  surfaceMuted: '#EFECE6',
-  border: '#E2DFD7',
-  borderSubtle: '#ECEAE3',
-  textPrimary: '#141B29',
-  textSecondary: '#475569',
-  textMuted: '#788296',
-  accent: '#0F172A',
-  accentText: '#FFFFFF',
-  accentSoft: '#E2E8F0',
-  positive: '#0D7A5F',
-  positiveSoft: '#E6F5F0',
-  negative: '#B9382C',
-  negativeSoft: '#FCECEA',
-  warning: '#9A6700',
-  warningSoft: '#FEF5E0',
+  surfaceMuted: '#EAF0ED',
+  glassSurface: 'rgba(255, 255, 255, 0.78)',
+  glassBorder: 'rgba(15, 23, 20, 0.10)',
+  glassHighlight: 'rgba(255, 255, 255, 0.90)',
+  border: '#DCE4E0',
+  borderSubtle: '#E8EEEB',
+  textPrimary: '#0E1513',
+  textSecondary: '#445750',
+  textMuted: '#6F827B',
+  accent: '#10B981',
+  accentText: '#041A12',
+  accentSoft: 'rgba(16, 185, 129, 0.14)',
+  crtDeep: '#071510',
+  crtSecondary: '#0D1F18',
+  positive: '#059669',
+  positiveSoft: 'rgba(5, 150, 105, 0.12)',
+  negative: '#DC2626',
+  negativeSoft: 'rgba(220, 38, 38, 0.10)',
+  warning: '#B45309',
+  warningSoft: 'rgba(180, 83, 9, 0.12)',
 };
 
 export const darkColors: ThemeColors = {
-  background: '#0B111E',
-  surface: '#131C2E',
-  surfaceElevated: '#1A253B',
-  surfaceMuted: '#192235',
-  border: '#25324B',
-  borderSubtle: '#1D283E',
-  textPrimary: '#F1F5F9',
-  textSecondary: '#A8B3C7',
-  textMuted: '#707E99',
-  accent: '#2DD4BF',
-  accentText: '#08121E',
-  accentSoft: '#12343A',
-  positive: '#34D399',
-  positiveSoft: '#0F2E26',
+  background: '#0B0F0E',
+  surface: '#121816',
+  surfaceElevated: '#18201D',
+  surfaceMuted: '#151D1A',
+  glassSurface: 'rgba(255, 255, 255, 0.06)',
+  glassBorder: 'rgba(255, 255, 255, 0.12)',
+  glassHighlight: 'rgba(255, 255, 255, 0.16)',
+  border: '#232E2A',
+  borderSubtle: '#1A2320',
+  textPrimary: '#F5F7F5',
+  textSecondary: '#9CAFA5',
+  textMuted: '#677A71',
+  accent: '#10B981',
+  accentText: '#04150F',
+  accentSoft: 'rgba(16, 185, 129, 0.16)',
+  crtDeep: '#071510',
+  crtSecondary: '#0D1F18',
+  positive: '#10B981',
+  positiveSoft: 'rgba(16, 185, 129, 0.15)',
   negative: '#F87171',
-  negativeSoft: '#35181C',
+  negativeSoft: 'rgba(248, 113, 113, 0.15)',
   warning: '#FBBF24',
-  warningSoft: '#33260F',
+  warningSoft: 'rgba(251, 191, 36, 0.15)',
 };
 
 export const spacing = {
@@ -75,7 +90,7 @@ export const radii = {
   sm: 8,
   md: 12,
   lg: 16,
-  xl: 20,
+  xl: 22,
   full: 9999,
 } as const;
 
