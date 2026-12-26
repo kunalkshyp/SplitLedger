@@ -73,9 +73,8 @@ export function FloatingDock() {
               />
               <Text
                 style={[
-                  theme.typography.captionMedium,
+                  theme.typography.navigation,
                   {
-                    fontSize: 11,
                     color: isActive ? theme.colors.accent : theme.colors.textSecondary,
                   },
                 ]}

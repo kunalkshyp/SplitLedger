@@ -158,7 +158,7 @@ export default function GroupDetailsScreen() {
                     amountMinor={ownerBalance}
                     showSign
                     style={[
-                      theme.typography.title,
+                      theme.typography.amountLarge,
                       {
                         color:
                           ownerBalance > 0
@@ -357,7 +357,7 @@ export default function GroupDetailsScreen() {
                       <View style={styles.expenseAmtCol}>
                         <Text
                           style={[
-                            theme.typography.subtitle,
+                            theme.typography.amountMedium,
                             {
                               color: isReversed
                                 ? theme.colors.textMuted

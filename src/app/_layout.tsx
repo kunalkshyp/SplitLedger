@@ -1,5 +1,16 @@
 import React, { useEffect } from 'react';
 import { StyleSheet } from 'react-native';
+import {
+  Inter_400Regular,
+  Inter_500Medium,
+  Inter_600SemiBold,
+  Inter_700Bold,
+} from '@expo-google-fonts/inter';
+import {
+  PlusJakartaSans_600SemiBold,
+  PlusJakartaSans_700Bold,
+} from '@expo-google-fonts/plus-jakarta-sans';
+import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
@@ -22,6 +33,7 @@ function RootNavigator() {
         screenOptions={{
           headerStyle: { backgroundColor: theme.colors.surface },
           headerTintColor: theme.colors.textPrimary,
+          headerTitleStyle: theme.typography.sectionHeading,
           headerShadowVisible: false,
           contentStyle: { backgroundColor: theme.colors.background },
           animation: 'slide_from_right',
@@ -44,11 +56,19 @@ function RootNavigator() {
 
 export default function RootLayout() {
   const themePreference = useUIStore((s) => s.themePreference);
+  const [fontsLoaded] = useFonts({
+    PlusJakartaSans_600SemiBold,
+    PlusJakartaSans_700Bold,
+    Inter_400Regular,
+    Inter_500Medium,
+    Inter_600SemiBold,
+    Inter_700Bold,
+  });
 
   return (
     <GestureHandlerRootView style={styles.root}>
       <SafeAreaProvider>
-        <ThemeProvider preference={themePreference}>
+        <ThemeProvider preference={themePreference} fontsLoaded={fontsLoaded}>
           <RootNavigator />
         </ThemeProvider>
       </SafeAreaProvider>

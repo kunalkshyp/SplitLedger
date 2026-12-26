@@ -78,7 +78,7 @@ export default function BalancesScreen() {
                 <AnimatedBalance
                   amountMinor={b.netMinor}
                   showSign
-                  style={[theme.typography.subtitle, { color }]}
+                  style={[theme.typography.amountMedium, { color }]}
                 />
               </View>
             </ScrollReveal>

@@ -72,7 +72,7 @@ export function Button({
       {loading ? (
         <ActivityIndicator size="small" color={palette.fg} />
       ) : (
-        <Text style={[theme.typography.subtitle, { color: palette.fg, fontSize: 15 }]}>
+        <Text style={[theme.typography.button, { color: palette.fg }]}>
           {title}
         </Text>
       )}

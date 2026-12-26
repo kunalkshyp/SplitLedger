@@ -94,13 +94,4 @@ export const radii = {
   full: 9999,
 } as const;
 
-export const typography = {
-  display: { fontSize: 28, lineHeight: 34, fontWeight: '700' as const, letterSpacing: -0.5 },
-  title: { fontSize: 20, lineHeight: 26, fontWeight: '700' as const, letterSpacing: -0.3 },
-  subtitle: { fontSize: 16, lineHeight: 22, fontWeight: '600' as const },
-  body: { fontSize: 15, lineHeight: 21, fontWeight: '400' as const },
-  bodyMedium: { fontSize: 15, lineHeight: 21, fontWeight: '500' as const },
-  caption: { fontSize: 13, lineHeight: 18, fontWeight: '400' as const },
-  captionMedium: { fontSize: 13, lineHeight: 18, fontWeight: '600' as const },
-  label: { fontSize: 11, lineHeight: 14, fontWeight: '600' as const, letterSpacing: 0.6 },
-} as const;
+export { createTypography, fontFamilies, typography, type TypographyScale } from './typography';

@@ -62,7 +62,7 @@ export default function HomeScreen() {
                 <Text style={[theme.typography.label, { color: '#10B981' }]}>
                   SPLITLEDGER · INR
                 </Text>
-                <Text style={[theme.typography.title, { color: '#F5F7F5', marginTop: 2 }]}>
+                <Text style={[theme.typography.brand, { color: '#F5F7F5', marginTop: 2 }]}>
                   Your Ledgers
                 </Text>
               </View>
@@ -83,7 +83,7 @@ export default function HomeScreen() {
                   amountMinor={totalNetMinor}
                   showSign
                   style={[
-                    theme.typography.display,
+                    theme.typography.amountHero,
                     {
                       color:
                         totalNetMinor > 0
@@ -205,7 +205,7 @@ export default function HomeScreen() {
 
                           <View style={styles.balanceCol}>
                             <Text
-                              style={[theme.typography.subtitle, { color: netColor }]}
+                              style={[theme.typography.amountMedium, { color: netColor }]}
                             >
                               {formatINR(item.ownerNetMinor, {
                                 showSign: true,

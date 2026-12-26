@@ -295,7 +295,7 @@ export default function SettlementsScreen() {
 
                     <Text
                       style={[
-                        theme.typography.subtitle,
+                        theme.typography.amountMedium,
                         { color: isReversed ? theme.colors.textMuted : theme.colors.positive },
                       ]}
                     >
